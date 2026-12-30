@@ -1,91 +1,91 @@
 {
-  "generated_at_utc": "2026-12-29T23:29:48.126069Z",
-  "raw_files_processed": 2,
-  "total_raw_records": 28,
+  "generated_at_utc": "2026-12-30T00:38:52.906437Z",
+  "raw_files_processed": 3,
+  "total_raw_records": 48,
   "duplicates_removed": 0,
-  "records_evaluated": 28,
-  "clean_records": 22,
-  "quarantine_records": 6,
-  "discard_rate_pct": 21.43,
-  "missing_or_zero_amount_pct": 54.55,
-  "regions_normalized_count": 10,
+  "records_evaluated": 48,
+  "clean_records": 41,
+  "quarantine_records": 7,
+  "discard_rate_pct": 14.58,
+  "missing_or_zero_amount_pct": 48.78,
+  "regions_normalized_count": 15,
   "quarantine_breakdown": {
-    "fechas_criticas_nulas": 6
+    "fechas_criticas_nulas": 7
   },
   "regional_bias_check": {
-    "max_diff_pp": 6.16,
+    "max_diff_pp": 3.81,
     "bias_detected": true
   },
   "regional_distribution": {
     "Región Metropolitana de Santiago": {
-      "before_pct": 7.14,
-      "after_pct": 9.09,
-      "diff_pp": 1.95
+      "before_pct": 18.75,
+      "after_pct": 21.95,
+      "diff_pp": 3.2
     },
     "Región de Arica y Parinacota": {
-      "before_pct": 3.57,
-      "after_pct": 4.55,
-      "diff_pp": 0.98
+      "before_pct": 2.08,
+      "after_pct": 2.44,
+      "diff_pp": 0.36
     },
     "Región de Aysén": {
-      "before_pct": 3.57,
-      "after_pct": 4.55,
-      "diff_pp": 0.98
+      "before_pct": 2.08,
+      "after_pct": 2.44,
+      "diff_pp": 0.36
     },
     "Región de Coquimbo": {
-      "before_pct": 3.57,
-      "after_pct": 4.55,
-      "diff_pp": 0.98
+      "before_pct": 6.25,
+      "after_pct": 7.32,
+      "diff_pp": 1.07
     },
     "Región de La Araucanía": {
-      "before_pct": 7.14,
-      "after_pct": 4.55,
-      "diff_pp": 2.59
+      "before_pct": 6.25,
+      "after_pct": 4.88,
+      "diff_pp": 1.37
     },
     "Región de Los Lagos": {
-      "before_pct": 10.71,
-      "after_pct": 9.09,
-      "diff_pp": 1.62
+      "before_pct": 6.25,
+      "after_pct": 4.88,
+      "diff_pp": 1.37
     },
     "Región de Los Ríos": {
-      "before_pct": 7.14,
-      "after_pct": 9.09,
-      "diff_pp": 1.95
+      "before_pct": 6.25,
+      "after_pct": 7.32,
+      "diff_pp": 1.07
     },
     "Región de Magallanes": {
-      "before_pct": 10.71,
-      "after_pct": 9.09,
-      "diff_pp": 1.62
+      "before_pct": 12.5,
+      "after_pct": 12.2,
+      "diff_pp": 0.3
     },
     "Región de O'Higgins": {
-      "before_pct": 10.71,
-      "after_pct": 4.55,
-      "diff_pp": 6.16
+      "before_pct": 6.25,
+      "after_pct": 2.44,
+      "diff_pp": 3.81
     },
     "Región de Tarapacá": {
-      "before_pct": 7.14,
-      "after_pct": 9.09,
-      "diff_pp": 1.95
+      "before_pct": 4.17,
+      "after_pct": 4.88,
+      "diff_pp": 0.71
     },
     "Región de Valparaíso": {
-      "before_pct": 3.57,
-      "after_pct": 4.55,
-      "diff_pp": 0.98
+      "before_pct": 6.25,
+      "after_pct": 4.88,
+      "diff_pp": 1.37
     },
     "Región de Ñuble": {
-      "before_pct": 10.71,
-      "after_pct": 13.64,
-      "diff_pp": 2.93
+      "before_pct": 8.33,
+      "after_pct": 9.76,
+      "diff_pp": 1.43
     },
     "Región del Biobío": {
-      "before_pct": 7.14,
-      "after_pct": 4.55,
-      "diff_pp": 2.59
+      "before_pct": 10.42,
+      "after_pct": 9.76,
+      "diff_pp": 0.66
     },
     "Región del Maule": {
-      "before_pct": 7.14,
-      "after_pct": 9.09,
-      "diff_pp": 1.95
+      "before_pct": 4.17,
+      "after_pct": 4.88,
+      "diff_pp": 0.71
     }
   }
 }
